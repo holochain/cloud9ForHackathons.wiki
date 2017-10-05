@@ -3,6 +3,8 @@
   * untar to `/usr/local`
   * chose to use `~/workspace/go` as `$GOPATH` as it seems more "cloud9ish". Dont know yet
   * created a little test to check if the hello world example go program runs
+    * in ~/workspace/cloud9tests/test.sh
+    * should print "hello, world!" or "go not installed correctly"
 * `go get github.com/metacurrency/holochain`
   * ran as normal, some error output, but doesnt seem to be important --- yet :)
 * `make`
