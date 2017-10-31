@@ -17,7 +17,7 @@
   * completed with no errors
 
 ### Holochain Maintenance
-#### 'go get -u -v github.com/metacurrency/holochain'
+#### `go get -u -v github.com/metacurrency/holochain`
   * will update Holochain and dependencies
   * use the package name "all" to update all go packages
   * run `make && make test` again
