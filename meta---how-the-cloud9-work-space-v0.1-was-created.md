@@ -7,7 +7,7 @@
     * should print "hello, wohrld!" or "go not installed correctly"
 * `go get github.com/metacurrency/holochain`
   * ran as normal, some error output, but doesnt seem to be important --- yet :)
-> cd `~/workspace/go/src/github.com/metacurrency/holochain`
+> `cd ~/workspace/go/src/github.com/metacurrency/holochain`
 * `make`
   * runs with no errors
 * `make test`
