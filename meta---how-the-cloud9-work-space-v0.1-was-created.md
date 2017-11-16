@@ -3,6 +3,15 @@
   * download the go binaries from https://golang.org/dl/
     * to `~/workspace/context/reality/programming/golang`
     * follow the instructions to install go
+      * into `~/workspace/bin`
+        * `cd ~/workspace/context/reality/programming/golang`
+        * `mkdir ~/workspace/local`
+        * `tar -C ~/workspace/local/ -xf go1.9.2.linux-amd64.tar.gz`
+        * 
+  * create a script `~/workspace/Scripts/installHolochain`
+    * that will export ~/workspace/local/go/bin into $PATH
+    * that will export $GOPATH / $GOBIN into the environment
+    * all users that clone this workspace will have to run this script
   * chose to use `~/workspace/go` as `$GOPATH` as it seems more "cloud9ish". Dont know yet
   * created a little test to check if the hello world example go program runs
     * in ~/workspace/cloud9tests/test.sh
