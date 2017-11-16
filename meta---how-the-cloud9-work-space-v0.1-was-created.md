@@ -2,7 +2,7 @@
 #### Install `go` as normal
   * download the go binaries from https://golang.org/dl/
     * to `~/workspace/context/reality/programming/golang`
-  * untar to `/usr/local`
+    * follow the instructions to install go
   * chose to use `~/workspace/go` as `$GOPATH` as it seems more "cloud9ish". Dont know yet
   * created a little test to check if the hello world example go program runs
     * in ~/workspace/cloud9tests/test.sh
