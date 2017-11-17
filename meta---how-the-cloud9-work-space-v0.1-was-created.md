@@ -7,12 +7,14 @@
         * `cd ~/workspace/context/reality/programming/golang`
         * `mkdir ~/workspace/local`
         * `tar -C ~/workspace/local/ -xf go1.9.2.linux-amd64.tar.gz`
-        * 
-  * create a script `~/workspace/Scripts/installHolochain`
+  * create a script `~/workspace/Scripts/installGo.sh`
     * that will export GOROOT to `~/workspace/local/go` into $PATH
     * that will export GOPATH to `~/workspace/go`
     * that will export GOBIN  to `$GOPATH/bin`
-    * all users that clone this workspace will have to run this script
+    * all users that clone this workspace will have to run
+      * `source Scripts/installGo.sh`
+  * install holochain
+    * `go get -d github.com/metacurrency/holochain`
   * chose to use `~/workspace/go` as `$GOPATH` as it seems more "cloud9ish". Dont know yet
   * created a little test to check if the hello world example go program runs
     * in ~/workspace/cloud9tests/test.sh
