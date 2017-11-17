@@ -13,8 +13,11 @@
     * that will export GOBIN  to `$GOPATH/bin`
     * all users that clone this workspace will have to run
       * `source Scripts/installGo.sh`
+  * download holochain and dependencies
+    * `go get -d -v github.com/metacurrency/holochain`
   * install holochain
-    * `go get -d github.com/metacurrency/holochain`
+    * `cd go/src/github.com/metacurrency/holochain`
+    * `make`
   * chose to use `~/workspace/go` as `$GOPATH` as it seems more "cloud9ish". Dont know yet
   * created a little test to check if the hello world example go program runs
     * in ~/workspace/cloud9tests/test.sh
